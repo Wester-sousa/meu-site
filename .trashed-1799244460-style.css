@@ -1,0 +1,264 @@
+/* Rolagem suave solicitada pelo professor */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Configurações gerais da página */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101116;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+/* Cabeçalho e logotipo */
+header {
+    background-color: #080b12;
+    border-bottom: 2px solid #287bff;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    color: #ffffff;
+    display: inline-block;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 5px 0 18px;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #287bff;
+}
+
+/* Menu de navegação */
+nav a {
+    border-radius: 6px;
+    color: #f5f5f5;
+    display: inline-block;
+    font-weight: bold;
+    margin: 5px 8px;
+    padding: 10px 14px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #287bff;
+}
+
+nav a:focus-visible,
+a:focus-visible {
+    outline: 3px solid #65a5ff;
+}
+
+/* Conteúdo principal */
+main {
+    margin: 30px auto;
+    max-width: 1000px;
+    padding: 0 20px;
+}
+
+.apresentacao {
+    text-align: center;
+}
+
+.apresentacao h1 {
+    color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.apresentacao p {
+    color: #c7cbd6;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.apresentacao .destaque {
+    color: #65a5ff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.banner {
+    border: 2px solid #287bff;
+    border-radius: 12px;
+    height: auto;
+    max-width: 100%;
+}
+
+/* Seção com cartões de jogos */
+.secao-jogos {
+    margin: 45px 0 30px;
+    text-align: center;
+}
+
+.secao-jogos h2 {
+    color: #65a5ff;
+    font-size: 26px;
+}
+
+.introducao {
+    color: #c7cbd6;
+    line-height: 1.6;
+}
+
+.lista-jogos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: center;
+    margin-top: 22px;
+}
+
+.jogo-card {
+    background-color: #1c1f2b;
+    border: 1px solid #454b60;
+    border-radius: 10px;
+    flex: 1 1 280px;
+    max-width: 310px;
+    padding: 14px;
+    text-align: left;
+}
+
+.jogo-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.jogo-conteudo {
+    padding: 8px;
+}
+
+.categoria {
+    color: #65a5ff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.jogo-conteudo h3 {
+    color: #ffffff;
+    font-size: 21px;
+}
+
+.jogo-conteudo p {
+    color: #c7cbd6;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.jogo-conteudo a {
+    color: #65a5ff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.jogo-conteudo a:hover {
+    text-decoration: underline;
+}
+
+/* Cartão sobre o portal */
+.cartao {
+    background-color: #1c1f2b;
+    border: 1px solid #454b60;
+    border-left: 4px solid #9147ff;
+    border-radius: 10px;
+    margin: 30px 0;
+    padding: 24px;
+}
+
+.cartao h2 {
+    color: #65a5ff;
+    margin-top: 0;
+}
+
+.cartao p {
+    color: #e0e3eb;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Rodapé e contato */
+footer {
+    background-color: #080b12;
+    border-top: 1px solid #287bff;
+    color: #c7cbd6;
+    padding: 22px 12px;
+    text-align: center;
+}
+
+footer p {
+    line-height: 1.6;
+}
+
+footer a {
+    color: #65a5ff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.frase-rodape {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.copyright {
+    font-size: 13px;
+}
+
+/* Ajuste para telas menores */
+@media (max-width: 600px) {
+    header {
+        padding: 18px 10px;
+    }
+
+    .apresentacao h1 {
+        font-size: 26px;
+    }
+
+    .jogo-card {
+        flex: 1 1 100%;
+    }
+}
+
+/* Créditos das capturas de tela */
+.credito-imagem {
+    color: #9da6bb;
+    font-size: 11px !important;
+    line-height: 1.4 !important;
+    margin-top: 12px;
+}
+
+.credito-imagem a {
+    color: #9fc4ff;
+}
+
+
+/* Imagens oficiais exibidas sem corte */
+.jogo-card img.imagem-sem-corte {
+    object-fit: contain;
+    background-color: #080b12;
+}
+
+.aviso-nao-oficial,
+.aviso-epic {
+    color: #aeb6c8;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 8px auto;
+    max-width: 900px;
+}
