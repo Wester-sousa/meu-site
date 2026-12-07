@@ -1,9 +1,8 @@
-/* Rolagem suave solicitada pelo professor */
+/* Rolagem suave */
 html {
     scroll-behavior: smooth;
 }
 
-/* Configurações gerais da página */
 * {
     box-sizing: border-box;
 }
